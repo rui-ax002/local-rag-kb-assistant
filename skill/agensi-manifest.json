@@ -1,0 +1,18 @@
+{
+  "name": "local-rag-kb-assistant",
+  "displayName": "Local RAG Knowledge-Base Assistant",
+  "description": "Multi-vendor local RAG Q&A system for Nvidia NIM, Ollama, and OpenAI-compatible endpoints.",
+  "author": "rui-ax002",
+  "version": "1.0.0",
+  "category": "Developer Tools / AI Knowledge Base",
+  "pricing": {
+    "type": "pay-per-call",
+    "priceUSD": 1.00
+  },
+  "supportedAgents": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Agensi Agent Runner"
+  ]
+}
